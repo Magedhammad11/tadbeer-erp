@@ -1,0 +1,108 @@
+{
+  "products": {
+    "title": "Products",
+    "subtitle": "Manage items, prices and stock levels",
+    "add": "Add product",
+    "edit": "Edit product",
+    "newTitle": "New product",
+    "editTitle": "Edit \"{{name}}\"",
+    "search": "Search by name, SKU or barcode...",
+    "allCategories": "All categories",
+    "allWarehouses": "All warehouses",
+    "stock": "Stock",
+    "minStock": "Min. stock",
+    "available": "Available",
+    "stockValue": "Stock value",
+    "margin": "Margin",
+    "empty": "No products yet",
+    "emptyHint": "Start by adding your first product",
+    "statusFilter": {
+      "all": "All",
+      "in": "In stock",
+      "low": "Low",
+      "out": "Out"
+    },
+    "sections": {
+      "basic": "Basic information",
+      "basicHint": "Name, category and unit of measure",
+      "pricing": "Pricing",
+      "pricingHint": "Cost, selling price and margin",
+      "stock": "Stock",
+      "stockHint": "Alert threshold and opening stock per warehouse",
+      "status": "Status"
+    },
+    "fields": {
+      "description": "Description",
+      "openingStock": "Opening stock",
+      "openingStockHint": "Recorded only when the product is created. Use stock adjustments to change quantities later.",
+      "minStockHint": "An alert is raised when total stock drops to this level",
+      "active": "Product is active",
+      "activeHint": "Inactive products are hidden from the POS and invoices",
+      "generateBarcode": "Generate barcode",
+      "priceBelowCost": "Selling price is below cost"
+    },
+    "details": {
+      "stockByWarehouse": "Stock by warehouse",
+      "recentMovements": "Recent stock movements",
+      "info": "Product information",
+      "totalStock": "Total stock",
+      "retailValue": "Retail value",
+      "noMovements": "No movements"
+    },
+    "deleted": "Product deleted"
+  },
+  "categories": {
+    "title": "Categories",
+    "subtitle": "Organize products into groups",
+    "add": "Add category",
+    "edit": "Edit category",
+    "productsCount": "Products",
+    "color": "Color",
+    "icon": "Icon",
+    "preview": "Preview",
+    "empty": "No categories"
+  },
+  "warehouses": {
+    "title": "Warehouses",
+    "subtitle": "Storage locations and their balances",
+    "add": "Add warehouse",
+    "edit": "Edit warehouse",
+    "manager": "Manager",
+    "productsCount": "Items in stock",
+    "totalQty": "Total units",
+    "stockValue": "Stock value",
+    "default": "Default",
+    "empty": "No warehouses"
+  },
+  "movements": {
+    "title": "Stock movements",
+    "subtitle": "Full log of every unit in and out",
+    "adjust": "Adjust stock",
+    "transfer": "Transfer",
+    "allTypes": "All movements",
+    "in": "In",
+    "out": "Out",
+    "qtyChange": "Quantity",
+    "empty": "No matching movements"
+  },
+  "adjust": {
+    "title": "Stock adjustment",
+    "description": "Increase or decrease a product's quantity in a warehouse (count, damage, differences)",
+    "direction": "Adjustment type",
+    "increase": "Increase",
+    "decrease": "Decrease",
+    "current": "Current balance in warehouse",
+    "after": "Balance after adjustment",
+    "reason": "Reason",
+    "reasonPlaceholder": "e.g. periodic count, damaged goods...",
+    "success": "Stock adjusted"
+  },
+  "transfer": {
+    "title": "Stock transfer",
+    "description": "Move a quantity of a product between two warehouses",
+    "from": "From warehouse",
+    "to": "To warehouse",
+    "available": "Available in source warehouse",
+    "success": "Transfer completed"
+  }
+}

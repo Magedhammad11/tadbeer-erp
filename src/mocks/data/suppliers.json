@@ -1,0 +1,196 @@
+[
+  {
+    "id": 1,
+    "code": "SUP-0001",
+    "name": "شركة المتحدة للتوزيع",
+    "nameEn": "United Distribution Co.",
+    "contactPerson": "أ. نهى مجدي",
+    "phone": "01095552766",
+    "email": "sales@supplier1.example",
+    "city": "alexandria",
+    "address": "",
+    "taxNumber": "467-540-773",
+    "paymentTermsDays": 60,
+    "categoryIds": [
+      1
+    ],
+    "active": true,
+    "notes": "",
+    "createdAt": "2025-11-05T09:02:00.000Z"
+  },
+  {
+    "id": 2,
+    "code": "SUP-0002",
+    "name": "الشرق الأوسط للحاسبات",
+    "nameEn": "Middle East Computers",
+    "contactPerson": "أ. نهى مجدي",
+    "phone": "01092713199",
+    "email": "sales@supplier2.example",
+    "city": "giza",
+    "address": "",
+    "taxNumber": "408-932-344",
+    "paymentTermsDays": 30,
+    "categoryIds": [
+      1,
+      2
+    ],
+    "active": true,
+    "notes": "",
+    "createdAt": "2025-11-22T17:15:00.000Z"
+  },
+  {
+    "id": 3,
+    "code": "SUP-0003",
+    "name": "النخبة للإلكترونيات",
+    "nameEn": "Elite Electronics",
+    "contactPerson": "م. شريف عادل",
+    "phone": "01527136122",
+    "email": "sales@supplier3.example",
+    "city": "ismailia",
+    "address": "",
+    "taxNumber": "959-569-956",
+    "paymentTermsDays": 60,
+    "categoryIds": [
+      2
+    ],
+    "active": true,
+    "notes": "",
+    "createdAt": "2025-09-27T17:04:00.000Z"
+  },
+  {
+    "id": 4,
+    "code": "SUP-0004",
+    "name": "شركة الطباعة الذكية",
+    "nameEn": "Smart Printing Solutions",
+    "contactPerson": "م. شريف عادل",
+    "phone": "01168380782",
+    "email": "sales@supplier4.example",
+    "city": "ismailia",
+    "address": "",
+    "taxNumber": "895-954-266",
+    "paymentTermsDays": 30,
+    "categoryIds": [
+      3
+    ],
+    "active": true,
+    "notes": "",
+    "createdAt": "2025-09-25T08:46:00.000Z"
+  },
+  {
+    "id": 5,
+    "code": "SUP-0005",
+    "name": "مؤسسة الرواد للأدوات المكتبية",
+    "nameEn": "Al Rowad Office Supplies",
+    "contactPerson": "م. شريف عادل",
+    "phone": "01193378235",
+    "email": "sales@supplier5.example",
+    "city": "assiut",
+    "address": "",
+    "taxNumber": "584-394-957",
+    "paymentTermsDays": 15,
+    "categoryIds": [
+      4,
+      3
+    ],
+    "active": true,
+    "notes": "",
+    "createdAt": "2025-11-12T08:56:00.000Z"
+  },
+  {
+    "id": 6,
+    "code": "SUP-0006",
+    "name": "شركة الفارس للأثاث",
+    "nameEn": "Al Fares Furniture",
+    "contactPerson": "أ. نهى مجدي",
+    "phone": "01170715130",
+    "email": "sales@supplier6.example",
+    "city": "zagazig",
+    "address": "",
+    "taxNumber": "176-755-954",
+    "paymentTermsDays": 60,
+    "categoryIds": [
+      5
+    ],
+    "active": true,
+    "notes": "",
+    "createdAt": "2025-11-09T14:24:00.000Z"
+  },
+  {
+    "id": 7,
+    "code": "SUP-0007",
+    "name": "مستلزمات الشبكات الحديثة",
+    "nameEn": "Modern Network Supplies",
+    "contactPerson": "أ. نهى مجدي",
+    "phone": "01064120027",
+    "email": "sales@supplier7.example",
+    "city": "zagazig",
+    "address": "",
+    "taxNumber": "124-426-262",
+    "paymentTermsDays": 60,
+    "categoryIds": [
+      6
+    ],
+    "active": true,
+    "notes": "",
+    "createdAt": "2025-11-03T15:45:00.000Z"
+  },
+  {
+    "id": 8,
+    "code": "SUP-0008",
+    "name": "شركة الواحة للمواد الغذائية",
+    "nameEn": "Oasis Food Supplies",
+    "contactPerson": "أ. وليد سعيد",
+    "phone": "01513076731",
+    "email": "sales@supplier8.example",
+    "city": "alexandria",
+    "address": "",
+    "taxNumber": "342-558-814",
+    "paymentTermsDays": 30,
+    "categoryIds": [
+      7
+    ],
+    "active": true,
+    "notes": "",
+    "createdAt": "2025-10-28T16:13:00.000Z"
+  },
+  {
+    "id": 9,
+    "code": "SUP-0009",
+    "name": "مصنع الجودة للمنظفات",
+    "nameEn": "Quality Detergents Factory",
+    "contactPerson": "أ. نهى مجدي",
+    "phone": "01547745369",
+    "email": "sales@supplier9.example",
+    "city": "mansoura",
+    "address": "",
+    "taxNumber": "730-610-961",
+    "paymentTermsDays": 15,
+    "categoryIds": [
+      8
+    ],
+    "active": true,
+    "notes": "",
+    "createdAt": "2025-09-28T12:15:00.000Z"
+  },
+  {
+    "id": 10,
+    "code": "SUP-0010",
+    "name": "شركة السهم للتجارة",
+    "nameEn": "Al Sahm Trading",
+    "contactPerson": "أ. نهى مجدي",
+    "phone": "01033149911",
+    "email": "sales@supplier10.example",
+    "city": "zagazig",
+    "address": "",
+    "taxNumber": "677-672-246",
+    "paymentTermsDays": 30,
+    "categoryIds": [
+      4,
+      7,
+      8
+    ],
+    "active": true,
+    "notes": "",
+    "createdAt": "2025-10-03T10:51:00.000Z"
+  }
+]

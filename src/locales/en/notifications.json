@@ -1,0 +1,24 @@
+{
+  "title": "Notifications",
+  "subtitle": "Stock, invoice and purchase order alerts",
+  "markAllRead": "Mark all as read",
+  "markRead": "Mark as read",
+  "empty": "No notifications",
+  "emptyUnread": "No unread notifications",
+  "unread": "Unread",
+  "all": "All",
+  "unreadCount": "{{count}} unread",
+  "viewAll": "View all notifications",
+  "types": {
+    "low_stock": "Low stock",
+    "invoice_overdue": "Overdue invoice",
+    "purchase_received": "Purchase received",
+    "system": "System"
+  },
+  "messages": {
+    "low_stock": "\"{{product}}\" is running low: {{qty}} left (minimum {{min}})",
+    "invoice_overdue": "Invoice {{number}} is overdue with {{amount}} outstanding",
+    "purchase_received": "Purchase order {{number}} was received into stock",
+    "system": "Welcome to Tadbeer! Start by setting up your company details in Settings"
+  }
+}

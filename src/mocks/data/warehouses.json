@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "code": "WH-CAI",
+    "name": "المخزن الرئيسي - القاهرة",
+    "nameEn": "Main Warehouse - Cairo",
+    "city": "cairo",
+    "address": "مدينة نصر، المنطقة الصناعية",
+    "manager": "إسلام فتحي",
+    "phone": "0225550101",
+    "isDefault": true,
+    "active": true,
+    "createdAt": "2025-09-25T07:49:00.000Z"
+  },
+  {
+    "id": 2,
+    "code": "WH-ALX",
+    "name": "مخزن الإسكندرية",
+    "nameEn": "Alexandria Warehouse",
+    "city": "alexandria",
+    "address": "برج العرب الجديدة",
+    "manager": "طارق يوسف",
+    "phone": "0335550202",
+    "isDefault": false,
+    "active": true,
+    "createdAt": "2025-09-25T07:07:00.000Z"
+  },
+  {
+    "id": 3,
+    "code": "WH-MNS",
+    "name": "مخزن فرع المنصورة",
+    "nameEn": "Mansoura Branch Store",
+    "city": "mansoura",
+    "address": "شارع الجمهورية",
+    "manager": "رامي عاطف",
+    "phone": "0505550303",
+    "isDefault": false,
+    "active": true,
+    "createdAt": "2025-09-25T14:30:00.000Z"
+  }
+]

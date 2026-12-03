@@ -1,0 +1,130 @@
+{
+  "title": "Settings",
+  "subtitle": "Company details, tax, receipts and display preferences",
+  "saved": "Settings saved",
+  "unsaved": "You have unsaved changes",
+  "discard": "Discard changes",
+  "tabs": {
+    "company": "Company",
+    "companyHint": "Name, registrations and contact",
+    "sales": "Sales & tax",
+    "salesHint": "Currency, tax and numbering",
+    "receipt": "Receipt",
+    "receiptHint": "Receipt footer and preview",
+    "appearance": "Appearance",
+    "appearanceHint": "Language and light / dark mode",
+    "data": "Data",
+    "dataHint": "Reset the demo data"
+  },
+  "company": {
+    "identityTitle": "Company identity",
+    "identityHint": "Shown on invoices, receipts and reports",
+    "name": "Company name (Arabic)",
+    "nameEn": "Company name (English)",
+    "taxNumber": "Tax number",
+    "taxNumberHint": "VAT registration number",
+    "commercialRegister": "Commercial register",
+    "contactTitle": "Contact details",
+    "contactHint": "Phone, email and address printed on documents",
+    "address": "Address (Arabic)",
+    "addressEn": "Address (English)"
+  },
+  "sales": {
+    "taxTitle": "Currency & tax",
+    "taxHint": "Applied to sales invoices and the point of sale",
+    "currency": "System currency",
+    "taxRate": "VAT rate",
+    "taxExample": "Example: an item priced 100 becomes {{total}} {{currency}} after tax",
+    "numberingTitle": "Document numbering",
+    "numberingHint": "Prefix used for new invoice and purchase order numbers",
+    "invoicePrefix": "Sales invoice prefix",
+    "purchasePrefix": "Purchase order prefix",
+    "nextNumber": "Example: {{example}}",
+    "inventoryTitle": "Inventory",
+    "inventoryHint": "Defaults for stock movements",
+    "defaultWarehouse": "Default warehouse",
+    "defaultWarehouseHint": "Pre-selected in the POS and new invoices",
+    "lowStockAlerts": "Low-stock alerts",
+    "lowStockAlertsHint": "Notify when a product reaches its minimum stock"
+  },
+  "currencies": {
+    "EGP": "Egyptian pound",
+    "SAR": "Saudi riyal",
+    "AED": "UAE dirham",
+    "USD": "US dollar",
+    "KWD": "Kuwaiti dinar"
+  },
+  "currencySymbols": {
+    "EGP": "EGP",
+    "SAR": "SAR",
+    "AED": "AED",
+    "USD": "USD",
+    "KWD": "KWD"
+  },
+  "receipt": {
+    "title": "Receipt footer",
+    "subtitle": "A message printed at the bottom of every POS receipt",
+    "footerAr": "Footer text (Arabic)",
+    "footerEn": "Footer text (English)",
+    "hint": "The Arabic text is printed when the interface is in Arabic and the English text when it is in English. Use it for your return policy or a thank-you note.",
+    "preview": "Live preview",
+    "previewHint": "80 mm thermal paper"
+  },
+  "receiptPreview": {
+    "companyPlaceholder": "Company name",
+    "phone": "Tel",
+    "taxNumber": "Tax no.",
+    "cr": "CR",
+    "title": "Simplified tax invoice",
+    "number": "Invoice no.",
+    "date": "Date",
+    "cashier": "Cashier",
+    "item": "Item",
+    "qty": "Qty",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "tax": "VAT ({{rate}}%)",
+    "grandTotal": "Total due",
+    "noFooter": "No footer text yet",
+    "items": {
+      "item1": "A4 copy paper",
+      "item2": "Ballpoint pens - box",
+      "item3": "Office stapler"
+    }
+  },
+  "appearance": {
+    "note": "These preferences belong to this browser and apply instantly - no need to save.",
+    "languageTitle": "Interface language",
+    "languageHint": "Changes the language and page direction",
+    "languages": {
+      "ar": "Arabic interface, right-to-left",
+      "en": "English interface, left-to-right"
+    },
+    "themeTitle": "Theme",
+    "themeHint": "Pick what is comfortable for your eyes",
+    "themes": {
+      "light": "Bright surfaces for daytime work",
+      "dark": "Dimmed colors that are easy on the eyes",
+      "system": "Follows your device setting automatically"
+    }
+  },
+  "data": {
+    "storageTitle": "Data storage",
+    "storageHint": "Where the demo data lives",
+    "storageText": "The system currently runs on a built-in demo API, and every change you make is stored in this browser only. Once connected to a real server, data will be stored in its database.",
+    "resetTitle": "Reset demo data",
+    "resetHint": "Restore the original sample data",
+    "warningTitle": "Before you continue",
+    "warning1": "Every invoice, product, customer and employee you added or changed will be removed.",
+    "warning2": "Settings, roles and users go back to their original values.",
+    "warning3": "The page will reload and you may need to sign in again.",
+    "resetButton": "Reset data",
+    "confirmTitle": "Reset all data?",
+    "confirmMessage": "All current data will be replaced with the original demo data. This cannot be undone."
+  },
+  "validation": {
+    "prefix": "English letters and numbers only (up to 8)",
+    "maxValue": "Must be at most {{max}}",
+    "maxLength": "Must be at most {{max}} characters"
+  }
+}

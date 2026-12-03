@@ -1,0 +1,74 @@
+{
+  "title": "Dashboard",
+  "greeting": {
+    "morning": "Good morning, {{name}}",
+    "afternoon": "Good afternoon, {{name}}",
+    "evening": "Good evening, {{name}}"
+  },
+  "subtitle": "Here's how your business is performing today.",
+  "loadFailed": "We couldn't load the dashboard",
+  "actions": {
+    "newInvoice": "New invoice",
+    "newPurchase": "Purchase order",
+    "reports": "Reports",
+    "refresh": "Refresh data"
+  },
+  "kpis": {
+    "revenue": "Revenue (30 days)",
+    "grossProfit": "Gross profit",
+    "orders": "Orders",
+    "avgOrderValue": "Average order value",
+    "receivables": "Receivables",
+    "inventoryValue": "Inventory value",
+    "lowStock": "Low-stock items",
+    "todaySales": "Today's sales",
+    "vsPrevious": "vs previous 30 days",
+    "noComparison": "No data for the previous period",
+    "margin": "Margin {{value}}",
+    "overdue": "Overdue invoices: {{count}}",
+    "noOverdue": "No overdue invoices",
+    "productsCount": "Products: {{count}} (at cost)",
+    "outOfStock": "Out of stock: {{count}}",
+    "allStocked": "Every product is above its minimum",
+    "todayInvoices": "Invoices today: {{count}}",
+    "sparkHint": "12-month trend"
+  },
+  "charts": {
+    "revenueTitle": "Revenue & profit",
+    "revenueSubtitle": "Last 12 months, excluding tax",
+    "revenue": "Revenue",
+    "profit": "Gross profit",
+    "orders": "Orders",
+    "margin": "Margin",
+    "categoryTitle": "Sales by category",
+    "categorySubtitle": "Last 30 days",
+    "total": "Total",
+    "other": "Other",
+    "uncategorized": "Uncategorized",
+    "topProductsTitle": "Top products",
+    "topProductsSubtitle": "By revenue, last 30 days",
+    "unitsSold": "Units sold",
+    "paymentsTitle": "Payment methods",
+    "paymentsSubtitle": "Customer receipts, last 30 days",
+    "collected": "Total collected",
+    "noSales": "No sales in this period"
+  },
+  "invoices": {
+    "title": "Recent invoices",
+    "subtitle": "The latest sales and POS receipts",
+    "empty": "No invoices yet"
+  },
+  "lowStock": {
+    "title": "Low stock",
+    "subtitle": "Products at or below their minimum",
+    "empty": "Stock levels look healthy",
+    "emptyHint": "Every product is above its minimum stock.",
+    "min": "Min {{value}}"
+  },
+  "activity": {
+    "title": "Recent activity",
+    "subtitle": "What your team has been working on",
+    "empty": "No activity yet",
+    "system": "System"
+  }
+}

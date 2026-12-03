@@ -1,0 +1,74 @@
+{
+  "title": "لوحة التحكم",
+  "greeting": {
+    "morning": "صباح الخير، {{name}}",
+    "afternoon": "طاب يومك، {{name}}",
+    "evening": "مساء الخير، {{name}}"
+  },
+  "subtitle": "إليك نظرة سريعة على أداء أعمالك اليوم.",
+  "loadFailed": "تعذّر تحميل لوحة التحكم",
+  "actions": {
+    "newInvoice": "فاتورة جديدة",
+    "newPurchase": "أمر شراء",
+    "reports": "التقارير",
+    "refresh": "تحديث البيانات"
+  },
+  "kpis": {
+    "revenue": "الإيرادات (30 يوماً)",
+    "grossProfit": "مجمل الربح",
+    "orders": "الطلبات",
+    "avgOrderValue": "متوسط قيمة الطلب",
+    "receivables": "مستحقات العملاء",
+    "inventoryValue": "قيمة المخزون",
+    "lowStock": "أصناف منخفضة المخزون",
+    "todaySales": "مبيعات اليوم",
+    "vsPrevious": "مقارنة بالـ 30 يوماً السابقة",
+    "noComparison": "لا توجد بيانات للفترة السابقة",
+    "margin": "هامش {{value}}",
+    "overdue": "فواتير متأخرة: {{count}}",
+    "noOverdue": "لا توجد فواتير متأخرة",
+    "productsCount": "عدد المنتجات: {{count}} (بسعر التكلفة)",
+    "outOfStock": "نفد مخزونها: {{count}}",
+    "allStocked": "جميع المنتجات فوق الحد الأدنى",
+    "todayInvoices": "فواتير اليوم: {{count}}",
+    "sparkHint": "اتجاه آخر 12 شهراً"
+  },
+  "charts": {
+    "revenueTitle": "الإيرادات والأرباح",
+    "revenueSubtitle": "آخر 12 شهراً، بدون الضريبة",
+    "revenue": "الإيرادات",
+    "profit": "مجمل الربح",
+    "orders": "الطلبات",
+    "margin": "الهامش",
+    "categoryTitle": "المبيعات حسب التصنيف",
+    "categorySubtitle": "آخر 30 يوماً",
+    "total": "الإجمالي",
+    "other": "أخرى",
+    "uncategorized": "بدون تصنيف",
+    "topProductsTitle": "الأكثر مبيعاً",
+    "topProductsSubtitle": "حسب الإيرادات، آخر 30 يوماً",
+    "unitsSold": "الكمية المباعة",
+    "paymentsTitle": "طرق الدفع",
+    "paymentsSubtitle": "متحصلات العملاء، آخر 30 يوماً",
+    "collected": "إجمالي المتحصلات",
+    "noSales": "لا توجد مبيعات في هذه الفترة"
+  },
+  "invoices": {
+    "title": "أحدث الفواتير",
+    "subtitle": "آخر فواتير المبيعات وإيصالات نقطة البيع",
+    "empty": "لا توجد فواتير بعد"
+  },
+  "lowStock": {
+    "title": "مخزون منخفض",
+    "subtitle": "منتجات وصلت إلى الحد الأدنى أو أقل",
+    "empty": "مستويات المخزون جيدة",
+    "emptyHint": "جميع المنتجات أعلى من حدها الأدنى.",
+    "min": "الحد الأدنى {{value}}"
+  },
+  "activity": {
+    "title": "آخر النشاطات",
+    "subtitle": "ما يعمل عليه فريقك مؤخراً",
+    "empty": "لا توجد نشاطات بعد",
+    "system": "النظام"
+  }
+}

@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "key": "admin",
+    "name": "مدير النظام",
+    "nameEn": "System Administrator",
+    "description": "صلاحيات كاملة على النظام",
+    "descriptionEn": "Full access to the whole system",
+    "permissions": [
+      "*"
+    ],
+    "isSystem": true,
+    "createdAt": "2025-09-25T08:50:00.000Z"
+  },
+  {
+    "id": 2,
+    "key": "manager",
+    "name": "مدير عام",
+    "nameEn": "General Manager",
+    "description": "إدارة العمليات اليومية والتقارير",
+    "descriptionEn": "Runs daily operations and reports",
+    "isSystem": false,
+    "permissions": [
+      "dashboard.view",
+      "products.view",
+      "products.create",
+      "products.update",
+      "products.delete",
+      "inventory.adjust",
+      "warehouses.manage",
+      "sales.view",
+      "sales.create",
+      "sales.cancel",
+      "pos.access",
+      "purchases.view",
+      "purchases.create",
+      "purchases.receive",
+      "customers.view",
+      "customers.manage",
+      "suppliers.view",
+      "suppliers.manage",
+      "payments.view",
+      "payments.create",
+      "reports.view",
+      "employees.view",
+      "employees.manage"
+    ],
+    "createdAt": "2025-09-25T16:45:00.000Z"
+  },
+  {
+    "id": 3,
+    "key": "accountant",
+    "name": "محاسب",
+    "nameEn": "Accountant",
+    "description": "الفواتير والمدفوعات والتقارير المالية",
+    "descriptionEn": "Invoices, payments and financial reports",
+    "isSystem": false,
+    "permissions": [
+      "dashboard.view",
+      "sales.view",
+      "purchases.view",
+      "customers.view",
+      "suppliers.view",
+      "payments.view",
+      "payments.create",
+      "reports.view",
+      "products.view"
+    ],
+    "createdAt": "2025-09-25T16:50:00.000Z"
+  },
+  {
+    "id": 4,
+    "key": "cashier",
+    "name": "كاشير",
+    "nameEn": "Cashier",
+    "description": "البيع من نقطة البيع وإدارة العملاء",
+    "descriptionEn": "Sells through the POS and manages customers",
+    "isSystem": false,
+    "permissions": [
+      "pos.access",
+      "sales.view",
+      "customers.view",
+      "customers.manage",
+      "products.view"
+    ],
+    "createdAt": "2025-09-25T17:12:00.000Z"
+  },
+  {
+    "id": 5,
+    "key": "storekeeper",
+    "name": "أمين مخزن",
+    "nameEn": "Storekeeper",
+    "description": "المنتجات والمخازن واستلام المشتريات",
+    "descriptionEn": "Products, warehouses and receiving purchases",
+    "isSystem": false,
+    "permissions": [
+      "products.view",
+      "products.create",
+      "products.update",
+      "inventory.adjust",
+      "warehouses.manage",
+      "purchases.view",
+      "purchases.receive",
+      "suppliers.view"
+    ],
+    "createdAt": "2025-09-25T08:44:00.000Z"
+  },
+  {
+    "id": 6,
+    "key": "hr",
+    "name": "موارد بشرية",
+    "nameEn": "HR Officer",
+    "description": "إدارة بيانات الموظفين",
+    "descriptionEn": "Manages employee records",
+    "isSystem": false,
+    "permissions": [
+      "employees.view",
+      "employees.manage",
+      "dashboard.view"
+    ],
+    "createdAt": "2025-09-25T16:30:00.000Z"
+  }
+]

@@ -1,0 +1,153 @@
+[
+  {
+    "id": 1,
+    "read": true,
+    "type": "system",
+    "params": {},
+    "link": "/",
+    "permission": null,
+    "createdAt": "2026-11-05T15:14:00.000Z"
+  },
+  {
+    "id": 2,
+    "read": true,
+    "type": "purchase_received",
+    "params": {
+      "number": "PO-00049"
+    },
+    "link": "/purchases/orders/49",
+    "permission": "purchases.view",
+    "createdAt": "2026-11-11T13:55:00.000Z"
+  },
+  {
+    "id": 3,
+    "read": true,
+    "type": "purchase_received",
+    "params": {
+      "number": "PO-00050"
+    },
+    "link": "/purchases/orders/50",
+    "permission": "purchases.view",
+    "createdAt": "2026-11-12T12:02:00.000Z"
+  },
+  {
+    "id": 4,
+    "read": false,
+    "type": "invoice_overdue",
+    "params": {
+      "number": "INV-00468",
+      "amount": 71022
+    },
+    "link": "/sales/invoices/468",
+    "permission": "payments.view",
+    "createdAt": "2026-11-13T09:54:00.000Z"
+  },
+  {
+    "id": 5,
+    "read": false,
+    "type": "low_stock",
+    "params": {
+      "product": "شاشة Dell مقاس 24 بوصة",
+      "productEn": "Dell 24\" Monitor",
+      "qty": 3,
+      "min": 4
+    },
+    "link": "/inventory/products?status=low",
+    "permission": "products.view",
+    "createdAt": "2026-11-15T10:44:00.000Z"
+  },
+  {
+    "id": 6,
+    "read": false,
+    "type": "low_stock",
+    "params": {
+      "product": "كرسي مكتب طبي",
+      "productEn": "Ergonomic Office Chair",
+      "qty": 3,
+      "min": 4
+    },
+    "link": "/inventory/products?status=low",
+    "permission": "products.view",
+    "createdAt": "2026-11-15T14:56:00.000Z"
+  },
+  {
+    "id": 7,
+    "read": false,
+    "type": "invoice_overdue",
+    "params": {
+      "number": "INV-00467",
+      "amount": 150822
+    },
+    "link": "/sales/invoices/467",
+    "permission": "payments.view",
+    "createdAt": "2026-11-16T08:25:00.000Z"
+  },
+  {
+    "id": 8,
+    "read": false,
+    "type": "low_stock",
+    "params": {
+      "product": "قهوة تركي 250 جرام",
+      "productEn": "Turkish Coffee 250g",
+      "qty": 24,
+      "min": 41
+    },
+    "link": "/inventory/products?status=low",
+    "permission": "products.view",
+    "createdAt": "2026-11-16T10:07:00.000Z"
+  },
+  {
+    "id": 9,
+    "read": false,
+    "type": "low_stock",
+    "params": {
+      "product": "ورق تصوير A4 - رزمة",
+      "productEn": "A4 Copy Paper - Ream",
+      "qty": 18,
+      "min": 30
+    },
+    "link": "/inventory/products?status=low",
+    "permission": "products.view",
+    "createdAt": "2026-11-16T16:31:00.000Z"
+  },
+  {
+    "id": 10,
+    "read": false,
+    "type": "low_stock",
+    "params": {
+      "product": "منظف أرضيات 3 لتر",
+      "productEn": "Floor Cleaner 3L",
+      "qty": 30,
+      "min": 50
+    },
+    "link": "/inventory/products?status=low",
+    "permission": "products.view",
+    "createdAt": "2026-11-19T00:36:00.000Z"
+  },
+  {
+    "id": 11,
+    "read": false,
+    "type": "low_stock",
+    "params": {
+      "product": "كيبورد Logitech K120",
+      "productEn": "Logitech K120 Keyboard",
+      "qty": 17,
+      "min": 28
+    },
+    "link": "/inventory/products?status=low",
+    "permission": "products.view",
+    "createdAt": "2026-11-19T01:04:00.000Z"
+  },
+  {
+    "id": 12,
+    "read": false,
+    "type": "invoice_overdue",
+    "params": {
+      "number": "INV-00470",
+      "amount": 80028
+    },
+    "link": "/sales/invoices/470",
+    "permission": "payments.view",
+    "createdAt": "2026-11-19T01:07:00.000Z"
+  }
+]

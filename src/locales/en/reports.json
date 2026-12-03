@@ -1,0 +1,183 @@
+{
+  "title": "Reports",
+  "subtitle": "Analyze sales, inventory, purchases and profitability, then export or print",
+  "tabs": {
+    "sales": "Sales",
+    "inventory": "Inventory",
+    "purchases": "Purchases",
+    "profitLoss": "Profit & loss",
+    "customers": "Customers"
+  },
+  "common": {
+    "period": "Period: {{period}}",
+    "generatedAt": "Generated on {{date}}",
+    "groupBy": {
+      "day": "Daily",
+      "month": "Monthly"
+    },
+    "allWarehouses": "All warehouses",
+    "allCategories": "All categories",
+    "allChannels": "All channels",
+    "loadFailed": "We couldn't load this report",
+    "noData": "No data for this period",
+    "noDataHint": "Try a different date range or filters.",
+    "margin": "Margin",
+    "marginValue": "Margin {{value}}",
+    "share": "Share",
+    "units": "Units",
+    "uncategorized": "Uncategorized",
+    "unknownUser": "Unknown user",
+    "searchProducts": "Search by product name or SKU"
+  },
+  "sales": {
+    "title": "Sales report",
+    "summary": {
+      "revenue": "Net revenue",
+      "revenueHint": "Excluding tax",
+      "grossProfit": "Gross profit",
+      "invoices": "Invoices",
+      "avgOrderValue": "Average order value",
+      "itemsSold": "Units sold",
+      "posShare": "POS share",
+      "posShareHint": "Of all invoices in the period",
+      "tax": "Tax collected",
+      "taxHint": "VAT on sales invoices",
+      "discount": "Discounts given"
+    },
+    "performance": "Sales performance",
+    "metric": {
+      "money": "Revenue & profit",
+      "invoices": "Invoices"
+    },
+    "revenue": "Revenue",
+    "profit": "Gross profit",
+    "invoices": "Invoices",
+    "avgOrder": "Avg. order",
+    "byCategory": "Revenue by category",
+    "byCategorySubtitle": "After line discounts, excluding tax",
+    "paymentMethods": "Payment methods",
+    "paymentMethodsSubtitle": "Customer receipts in the period",
+    "collected": "Collected",
+    "topProducts": "Top products",
+    "topProductsSubtitle": "Top 10 products by revenue",
+    "byUser": "Sales by user",
+    "byUserSubtitle": "Invoices issued by each team member",
+    "export": {
+      "series": "Sales by period",
+      "topProducts": "Top products",
+      "byCategory": "Sales by category",
+      "byUser": "Sales by user",
+      "paymentMethods": "Payment methods"
+    }
+  },
+  "inventory": {
+    "title": "Inventory report",
+    "summary": {
+      "products": "Products",
+      "totalQty": "Units in stock",
+      "stockValue": "Stock value",
+      "atCost": "Valued at cost price",
+      "retailValue": "Retail value",
+      "potential": "Potential profit {{value}}",
+      "lowStock": "Below minimum",
+      "outOfStock": "Out of stock"
+    },
+    "byCategory": "Stock value by category",
+    "byCategorySubtitle": "At cost price",
+    "byWarehouse": "Stock by warehouse",
+    "byWarehouseSubtitle": "Value and units held in each warehouse",
+    "warehouseQty": "{{qty}} units",
+    "selected": "Selected",
+    "totalValue": "Total stock value",
+    "items": "Stock items",
+    "itemsSubtitle": "{{count}} products",
+    "minStock": "Min. stock",
+    "stockValue": "Stock value",
+    "retailValue": "Retail value",
+    "filteredValue": "Value of listed items",
+    "export": {
+      "items": "Stock items",
+      "byCategory": "Stock by category",
+      "byWarehouse": "Stock by warehouse"
+    }
+  },
+  "purchases": {
+    "title": "Purchases report",
+    "summary": {
+      "total": "Total purchases",
+      "orders": "Purchase orders",
+      "ordersHint": "Received: {{received}} · Pending: {{pending}}",
+      "paid": "Paid to suppliers",
+      "paidHint": "On received orders",
+      "outstanding": "Outstanding to suppliers",
+      "overdue": "Overdue orders: {{count}}",
+      "noOverdue": "No overdue orders"
+    },
+    "chart": "Purchases over time",
+    "total": "Purchases",
+    "orders": "Orders",
+    "bySupplier": "Purchases by supplier",
+    "bySupplierSubtitle": "Paid and balance cover received orders only",
+    "export": {
+      "series": "Purchases by period",
+      "suppliers": "Purchases by supplier"
+    }
+  },
+  "profitLoss": {
+    "title": "Profit & loss statement",
+    "statement": "Income statement",
+    "item": "Item",
+    "ofRevenue": "% of revenue",
+    "revenue": "Revenue",
+    "revenueHint": "Net sales, excluding tax",
+    "cogs": "Cost of goods sold",
+    "cogsHint": "Cost price of the items sold",
+    "grossProfit": "Gross profit",
+    "grossMargin": "Gross margin",
+    "expenses": "Operating expenses",
+    "expensesHint": "Payroll: {{amount}} per month × {{months}} months",
+    "netProfit": "Net profit",
+    "netMargin": "Net margin",
+    "marginShort": "Margin",
+    "taxCollected": "Tax collected",
+    "taxHint": "Not included in revenue",
+    "taxMemo": "VAT collected on behalf of the tax authority, not part of revenue",
+    "chart": "Monthly performance",
+    "chartSubtitle": "Revenue, gross profit and net profit by month",
+    "monthly": "Monthly breakdown",
+    "monthlySubtitle": "Income statement figures for each month",
+    "export": {
+      "statement": "Income statement",
+      "monthly": "Monthly breakdown"
+    }
+  },
+  "customers": {
+    "title": "Customers report",
+    "summary": {
+      "active": "Active customers",
+      "activeHint": "Account customers who bought in the period",
+      "revenue": "Customer sales",
+      "revenueHint": "Including tax",
+      "balance": "Outstanding balance",
+      "balanceHint": "Unpaid on invoices in the period",
+      "walkInShare": "Walk-in share",
+      "walkInHint": "Of sales to walk-in customers"
+    },
+    "topChart": "Top customers",
+    "topChartSubtitle": "Top 10 account customers by sales",
+    "mix": "Sales mix",
+    "mixSubtitle": "Account customers vs walk-in sales",
+    "accountCustomers": "Account customers",
+    "walkIn": "Walk-in customers",
+    "walkInBadge": "Walk-in",
+    "table": "Customer ranking",
+    "tableSubtitle": "{{count}} customers",
+    "search": "Search customers",
+    "invoices": "Invoices",
+    "revenue": "Sales",
+    "lastInvoice": "Last invoice",
+    "export": {
+      "customers": "Customer ranking"
+    }
+  }
+}

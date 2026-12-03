@@ -1,0 +1,20 @@
+{
+  "company": {
+    "name": "شركة تدبير للتجارة والتوزيع",
+    "nameEn": "Tadbeer Trading & Distribution",
+    "taxNumber": "512-345-678",
+    "commercialRegister": "154872",
+    "phone": "0225550100",
+    "email": "info@tadbeer.test",
+    "address": "15 شارع عباس العقاد، مدينة نصر، القاهرة",
+    "addressEn": "15 Abbas El Akkad St, Nasr City, Cairo"
+  },
+  "currency": "EGP",
+  "taxRate": 14,
+  "invoicePrefix": "INV",
+  "purchasePrefix": "PO",
+  "defaultWarehouseId": 1,
+  "lowStockAlerts": true,
+  "receiptFooter": "شكراً لتعاملكم معنا - البضاعة المباعة ترد خلال 14 يوماً",
+  "receiptFooterEn": "Thank you for your business - returns accepted within 14 days"
+}

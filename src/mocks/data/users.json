@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "أحمد حسن",
+    "nameEn": "Ahmed Hassan",
+    "email": "admin@tadbeer.test",
+    "password": "admin123",
+    "roleId": 1,
+    "employeeId": 1,
+    "active": true,
+    "lastLoginAt": "2026-11-16T09:01:00.000Z",
+    "createdAt": "2025-10-15T06:21:00.000Z"
+  },
+  {
+    "id": 2,
+    "name": "منى عادل",
+    "nameEn": "Mona Adel",
+    "email": "manager@tadbeer.test",
+    "password": "manager123",
+    "roleId": 2,
+    "employeeId": 2,
+    "active": true,
+    "lastLoginAt": "2026-11-17T11:15:00.000Z",
+    "createdAt": "2025-10-15T15:59:00.000Z"
+  },
+  {
+    "id": 3,
+    "name": "محمود سمير",
+    "nameEn": "Mahmoud Samir",
+    "email": "accountant@tadbeer.test",
+    "password": "account123",
+    "roleId": 3,
+    "employeeId": 3,
+    "active": true,
+    "lastLoginAt": "2026-11-19T00:21:00.000Z",
+    "createdAt": "2025-10-15T10:50:00.000Z"
+  },
+  {
+    "id": 4,
+    "name": "نورهان خالد",
+    "nameEn": "Nourhan Khaled",
+    "email": "cashier@tadbeer.test",
+    "password": "cashier123",
+    "roleId": 4,
+    "employeeId": 4,
+    "active": true,
+    "lastLoginAt": "2026-11-17T08:56:00.000Z",
+    "createdAt": "2025-10-15T10:24:00.000Z"
+  },
+  {
+    "id": 5,
+    "name": "إسلام فتحي",
+    "nameEn": "Islam Fathy",
+    "email": "store@tadbeer.test",
+    "password": "store123",
+    "roleId": 5,
+    "employeeId": 5,
+    "active": true,
+    "lastLoginAt": "2026-11-17T14:42:00.000Z",
+    "createdAt": "2025-10-15T12:14:00.000Z"
+  },
+  {
+    "id": 6,
+    "name": "هبة محمد",
+    "nameEn": "Heba Mohamed",
+    "email": "hr@tadbeer.test",
+    "password": "hr123",
+    "roleId": 6,
+    "employeeId": 6,
+    "active": true,
+    "lastLoginAt": "2026-11-19T01:18:00.000Z",
+    "createdAt": "2025-10-15T09:19:00.000Z"
+  }
+]

@@ -1,0 +1,119 @@
+{
+  "plural": {
+    "orders_one": "{{n}} order",
+    "orders_other": "{{n}} orders"
+  },
+  "list": {
+    "title": "Purchase orders",
+    "subtitle": "Order from suppliers, receive stock and track what you owe",
+    "new": "New purchase order",
+    "search": "Search by order number or supplier...",
+    "allSuppliers": "All suppliers",
+    "allPaymentStatuses": "All payment statuses",
+    "empty": "No purchase orders yet",
+    "emptyHint": "Create a purchase order to restock your warehouses.",
+    "receivedOn": "Received {{date}}",
+    "late": "Late",
+    "columns": {
+      "number": "Order no.",
+      "expected": "Expected delivery",
+      "paymentStatus": "Payment"
+    }
+  },
+  "summary": {
+    "purchases": "Total purchases",
+    "open": "Open orders",
+    "openHint": "{{orders}} awaiting delivery",
+    "payable": "Due to suppliers",
+    "overdue": "Overdue payments"
+  },
+  "actions": {
+    "receive": "Receive order",
+    "recordPayment": "Record payment",
+    "cancelOrder": "Cancel order",
+    "placeOrder": "Place order"
+  },
+  "cancel": {
+    "title": "Cancel purchase order {{number}}",
+    "warning": "The order will be closed and can no longer be edited or received.",
+    "done": "Purchase order {{number}} has been cancelled"
+  },
+  "receive": {
+    "title": "Receive purchase order",
+    "confirm": "Confirm receipt",
+    "success": "Order {{number}} received - stock updated",
+    "summary": "{{units}} will be added to {{warehouse}}",
+    "costNote": "Product costs will be updated to the unit costs of this order.",
+    "irreversible": "After receiving, the order can no longer be edited or cancelled, and the amount becomes payable to the supplier."
+  },
+  "form": {
+    "newTitle": "New purchase order",
+    "editTitle": "Edit purchase order {{number}}",
+    "newSubtitle": "Stock is added to the warehouse only when the order is received",
+    "editSubtitle": "Draft and ordered purchase orders can still be changed",
+    "unitCost": "Unit cost",
+    "expectedBeforeDate": "Expected date cannot be before the order date",
+    "suggestLowStock": "Add low-stock items",
+    "noLowStock": "No low-stock products found for this warehouse",
+    "lowStockAdded_one": "Added {{n}} low-stock product",
+    "lowStockAdded_other": "Added {{n}} low-stock products",
+    "updated": "Purchase order {{number}} updated",
+    "draftSaved": "Draft {{number}} saved",
+    "placed": "Purchase order {{number}} placed",
+    "lockedTitle": "This purchase order can no longer be edited",
+    "lockedText": "Its status is \"{{status}}\". Only draft and ordered purchase orders can be changed.",
+    "backToOrder": "Back to the order",
+    "saveDraft": "Save as draft",
+    "savePlace": "Save & place order",
+    "sections": {
+      "order": "Supplier & delivery",
+      "orderHint": "Who you are ordering from and where the goods will be delivered",
+      "items": "Items",
+      "itemsHint": "Unit costs default to the latest product cost and can be adjusted"
+    },
+    "selectSupplier": "Select a supplier",
+    "searchSupplier": "Search by name, code or phone...",
+    "deliverTo": "Deliver to warehouse",
+    "warehouseHint": "Received quantities are added to this warehouse",
+    "orderDate": "Order date",
+    "expectedDate": "Expected delivery",
+    "expectedHint": "Used to flag late deliveries",
+    "notesHint": "Printed on the purchase order",
+    "notesPlaceholder": "Delivery instructions, agreed terms...",
+    "supplierCard": "Supplier",
+    "contactPerson": "Contact person",
+    "paymentTerms": "Payment terms",
+    "supplierBalance": "Balance owed",
+    "dueAfterReceipt": "Payment is due {{duration}} after the order is received.",
+    "noSupplier": "Select a supplier to see their contact details and payment terms.",
+    "editNote": "Created on {{date}}. Changes recalculate the totals with the current tax rate.",
+    "stockNote": "Saving as draft keeps the order internal. Placing it marks it as sent to the supplier."
+  },
+  "progress": {
+    "title": "Order progress",
+    "created": "Created",
+    "ordered": "Ordered from supplier",
+    "orderedHint": "Waiting to be placed",
+    "received": "Received in warehouse",
+    "expected": "Expected {{date}}",
+    "cancelled": "Cancelled"
+  },
+  "details": {
+    "title": "Purchase order",
+    "cancelledBanner": "This purchase order was cancelled",
+    "lateBanner": "Delivery is {{duration}} late",
+    "lateHint": "Contact the supplier or update the expected delivery date.",
+    "overdueBanner": "Supplier payment of {{amount}} is {{duration}} overdue",
+    "paymentTitle": "Supplier payment",
+    "paymentAfterReceipt": "Payment to the supplier becomes due once the order is received.",
+    "infoTitle": "Order details"
+  },
+  "document": {
+    "title": "Purchase order",
+    "supplier": "Supplier",
+    "paymentDue": "Payment due",
+    "preparedBy": "Prepared by",
+    "approvedBy": "Approved by",
+    "supplierSignature": "Supplier signature"
+  }
+}

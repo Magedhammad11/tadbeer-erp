@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "code": "CMP",
+    "name": "أجهزة كمبيوتر",
+    "nameEn": "Computers",
+    "color": "#2549eb",
+    "icon": "laptop",
+    "description": "",
+    "createdAt": "2025-10-15T12:22:00.000Z"
+  },
+  {
+    "id": 2,
+    "code": "ELC",
+    "name": "إلكترونيات وملحقات",
+    "nameEn": "Electronics & Accessories",
+    "color": "#7c3aed",
+    "icon": "headphones",
+    "description": "",
+    "createdAt": "2025-10-15T09:55:00.000Z"
+  },
+  {
+    "id": 3,
+    "code": "PRN",
+    "name": "طابعات وأحبار",
+    "nameEn": "Printers & Ink",
+    "color": "#0891b2",
+    "icon": "printer",
+    "description": "",
+    "createdAt": "2025-10-15T07:30:00.000Z"
+  },
+  {
+    "id": 4,
+    "code": "OFC",
+    "name": "مستلزمات مكتبية",
+    "nameEn": "Office Supplies",
+    "color": "#ea580c",
+    "icon": "pen-tool",
+    "description": "",
+    "createdAt": "2025-10-15T17:42:00.000Z"
+  },
+  {
+    "id": 5,
+    "code": "FRN",
+    "name": "أثاث مكتبي",
+    "nameEn": "Office Furniture",
+    "color": "#65a30d",
+    "icon": "armchair",
+    "description": "",
+    "createdAt": "2025-10-15T14:03:00.000Z"
+  },
+  {
+    "id": 6,
+    "code": "NET",
+    "name": "شبكات",
+    "nameEn": "Networking",
+    "color": "#0d9488",
+    "icon": "router",
+    "description": "",
+    "createdAt": "2025-10-15T15:20:00.000Z"
+  },
+  {
+    "id": 7,
+    "code": "BEV",
+    "name": "مشروبات وضيافة",
+    "nameEn": "Beverages",
+    "color": "#dc2626",
+    "icon": "coffee",
+    "description": "",
+    "createdAt": "2025-10-15T10:18:00.000Z"
+  },
+  {
+    "id": 8,
+    "code": "CLN",
+    "name": "منظفات",
+    "nameEn": "Cleaning Supplies",
+    "color": "#db2777",
+    "icon": "spray-can",
+    "description": "",
+    "createdAt": "2025-10-15T17:57:00.000Z"
+  }
+]

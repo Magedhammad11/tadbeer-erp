@@ -1,0 +1,89 @@
+{
+  "recordPayment": {
+    "titleSale": "Record customer receipt",
+    "titlePurchase": "Record supplier payment",
+    "description": "Pick the invoice, then enter the amount and payment method",
+    "typeSale": "Customer receipt",
+    "typePurchase": "Supplier payment",
+    "invoice": "Invoice",
+    "selectInvoice": "Select an open invoice",
+    "searchInvoice": "Search by invoice number or name...",
+    "noOpenInvoices": "No open invoices",
+    "payFull": "Pay full balance",
+    "referenceHint": "Transfer or cheque number (optional)",
+    "submit": "Record payment",
+    "success": "Payment {{number}} recorded",
+    "exceeds": "Amount exceeds the remaining balance ({{amount}})",
+    "after": "Remaining after this payment",
+    "settled": "Fully paid"
+  },
+  "invoices": {
+    "title": "All invoices",
+    "subtitle": "Sales invoices and supplier bills in one place, with what's paid and what's due",
+    "search": "Search by invoice number or name...",
+    "allStatuses": "All statuses",
+    "party": "Customer / supplier",
+    "recordPayment": "Record payment",
+    "empty": "No invoices yet",
+    "emptyHint": "Sales invoices and received purchase orders will appear here",
+    "type": {
+      "all": "All",
+      "sale": "Sales",
+      "purchase": "Purchases"
+    },
+    "typeBadge": {
+      "sale": "Sales",
+      "purchase": "Purchase"
+    },
+    "summary": {
+      "receivable": "Receivables",
+      "receivableHint": "Still due from customers",
+      "payable": "Payables",
+      "payableHint": "Still due to suppliers",
+      "net": "Net position",
+      "netHint": "Receivables minus payables",
+      "overdue": "Overdue invoices",
+      "overdueHint": "Past their due date and not fully paid"
+    }
+  },
+  "payments": {
+    "title": "Payments",
+    "subtitle": "Customer receipts and supplier payments with printable vouchers",
+    "add": "Record payment",
+    "search": "Search by number, invoice, reference or name...",
+    "allMethods": "All methods",
+    "party": "Customer / supplier",
+    "empty": "No payments yet",
+    "emptyHint": "Recorded receipts and supplier payments will appear here",
+    "type": {
+      "all": "All",
+      "receipt": "Receipts",
+      "disbursement": "Disbursements"
+    },
+    "summary": {
+      "received": "Total received",
+      "receivedHint": "Collected from customers",
+      "paid": "Total paid",
+      "paidHint": "Paid to suppliers",
+      "net": "Net cash flow",
+      "netHint": "Received minus paid",
+      "count": "Number of payments",
+      "countHint": "All recorded payments",
+      "countFiltered": "Matching the current filters"
+    }
+  },
+  "voucher": {
+    "title": "Payment voucher",
+    "receiptTitle": "Receipt voucher",
+    "disbursementTitle": "Payment voucher",
+    "receivedFrom": "Received from",
+    "paidTo": "Paid to",
+    "amount": "Amount",
+    "forInvoice": "Against invoice",
+    "issuedBy": "Issued by",
+    "payer": "Paid by",
+    "receiver": "Received by",
+    "signature": "Signature",
+    "print": "Print voucher"
+  }
+}

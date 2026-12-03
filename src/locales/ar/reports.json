@@ -1,0 +1,183 @@
+{
+  "title": "التقارير",
+  "subtitle": "حلّل المبيعات والمخزون والمشتريات والربحية، ثم صدّر التقرير أو اطبعه",
+  "tabs": {
+    "sales": "المبيعات",
+    "inventory": "المخزون",
+    "purchases": "المشتريات",
+    "profitLoss": "الأرباح والخسائر",
+    "customers": "العملاء"
+  },
+  "common": {
+    "period": "الفترة: {{period}}",
+    "generatedAt": "تاريخ الإصدار: {{date}}",
+    "groupBy": {
+      "day": "يومي",
+      "month": "شهري"
+    },
+    "allWarehouses": "كل المخازن",
+    "allCategories": "كل التصنيفات",
+    "allChannels": "كل قنوات البيع",
+    "loadFailed": "تعذّر تحميل هذا التقرير",
+    "noData": "لا توجد بيانات في هذه الفترة",
+    "noDataHint": "جرّب فترة زمنية أو فلاتر مختلفة.",
+    "margin": "الهامش",
+    "marginValue": "هامش {{value}}",
+    "share": "النسبة",
+    "units": "الكمية",
+    "uncategorized": "بدون تصنيف",
+    "unknownUser": "مستخدم غير معروف",
+    "searchProducts": "ابحث باسم المنتج أو رمز الصنف"
+  },
+  "sales": {
+    "title": "تقرير المبيعات",
+    "summary": {
+      "revenue": "صافي الإيرادات",
+      "revenueHint": "بدون الضريبة",
+      "grossProfit": "مجمل الربح",
+      "invoices": "عدد الفواتير",
+      "avgOrderValue": "متوسط قيمة الطلب",
+      "itemsSold": "الكمية المباعة",
+      "posShare": "حصة نقطة البيع",
+      "posShareHint": "من إجمالي فواتير الفترة",
+      "tax": "الضريبة المحصّلة",
+      "taxHint": "ضريبة القيمة المضافة على فواتير البيع",
+      "discount": "الخصومات الممنوحة"
+    },
+    "performance": "أداء المبيعات",
+    "metric": {
+      "money": "الإيرادات والأرباح",
+      "invoices": "الفواتير"
+    },
+    "revenue": "الإيرادات",
+    "profit": "مجمل الربح",
+    "invoices": "الفواتير",
+    "avgOrder": "متوسط الطلب",
+    "byCategory": "الإيرادات حسب التصنيف",
+    "byCategorySubtitle": "بعد خصومات الأصناف وبدون الضريبة",
+    "paymentMethods": "طرق الدفع",
+    "paymentMethodsSubtitle": "متحصلات العملاء خلال الفترة",
+    "collected": "المتحصلات",
+    "topProducts": "الأكثر مبيعاً",
+    "topProductsSubtitle": "أعلى 10 منتجات من حيث الإيرادات",
+    "byUser": "المبيعات حسب المستخدم",
+    "byUserSubtitle": "الفواتير التي أصدرها كل عضو في الفريق",
+    "export": {
+      "series": "المبيعات حسب الفترة",
+      "topProducts": "الأكثر مبيعاً",
+      "byCategory": "المبيعات حسب التصنيف",
+      "byUser": "المبيعات حسب المستخدم",
+      "paymentMethods": "طرق الدفع"
+    }
+  },
+  "inventory": {
+    "title": "تقرير المخزون",
+    "summary": {
+      "products": "المنتجات",
+      "totalQty": "إجمالي الكميات",
+      "stockValue": "قيمة المخزون",
+      "atCost": "محسوبة بسعر التكلفة",
+      "retailValue": "القيمة البيعية",
+      "potential": "ربح متوقع {{value}}",
+      "lowStock": "تحت الحد الأدنى",
+      "outOfStock": "نفد المخزون"
+    },
+    "byCategory": "قيمة المخزون حسب التصنيف",
+    "byCategorySubtitle": "بسعر التكلفة",
+    "byWarehouse": "المخزون حسب المخزن",
+    "byWarehouseSubtitle": "القيمة والكميات في كل مخزن",
+    "warehouseQty": "{{qty}} وحدة",
+    "selected": "المخزن المحدد",
+    "totalValue": "إجمالي قيمة المخزون",
+    "items": "أصناف المخزون",
+    "itemsSubtitle": "عدد المنتجات: {{count}}",
+    "minStock": "الحد الأدنى",
+    "stockValue": "قيمة المخزون",
+    "retailValue": "القيمة البيعية",
+    "filteredValue": "قيمة الأصناف المعروضة",
+    "export": {
+      "items": "أصناف المخزون",
+      "byCategory": "المخزون حسب التصنيف",
+      "byWarehouse": "المخزون حسب المخزن"
+    }
+  },
+  "purchases": {
+    "title": "تقرير المشتريات",
+    "summary": {
+      "total": "إجمالي المشتريات",
+      "orders": "أوامر الشراء",
+      "ordersHint": "مستلمة: {{received}} · قيد الانتظار: {{pending}}",
+      "paid": "المدفوع للموردين",
+      "paidHint": "على الأوامر المستلمة",
+      "outstanding": "المستحق للموردين",
+      "overdue": "أوامر متأخرة السداد: {{count}}",
+      "noOverdue": "لا توجد أوامر متأخرة"
+    },
+    "chart": "المشتريات عبر الزمن",
+    "total": "المشتريات",
+    "orders": "الأوامر",
+    "bySupplier": "المشتريات حسب المورد",
+    "bySupplierSubtitle": "المدفوع والرصيد للأوامر المستلمة فقط",
+    "export": {
+      "series": "المشتريات حسب الفترة",
+      "suppliers": "المشتريات حسب المورد"
+    }
+  },
+  "profitLoss": {
+    "title": "قائمة الأرباح والخسائر",
+    "statement": "قائمة الدخل",
+    "item": "البند",
+    "ofRevenue": "% من الإيرادات",
+    "revenue": "الإيرادات",
+    "revenueHint": "صافي المبيعات بدون الضريبة",
+    "cogs": "تكلفة البضاعة المباعة",
+    "cogsHint": "سعر تكلفة الأصناف المباعة",
+    "grossProfit": "مجمل الربح",
+    "grossMargin": "هامش مجمل الربح",
+    "expenses": "المصروفات التشغيلية",
+    "expensesHint": "الرواتب الشهرية {{amount}} × عدد الأشهر ({{months}})",
+    "netProfit": "صافي الربح",
+    "netMargin": "هامش صافي الربح",
+    "marginShort": "هامش",
+    "taxCollected": "الضريبة المحصّلة",
+    "taxHint": "غير مدرجة في الإيرادات",
+    "taxMemo": "ضريبة قيمة مضافة محصّلة لصالح مصلحة الضرائب وليست جزءاً من الإيرادات",
+    "chart": "الأداء الشهري",
+    "chartSubtitle": "الإيرادات ومجمل الربح وصافي الربح لكل شهر",
+    "monthly": "التفصيل الشهري",
+    "monthlySubtitle": "أرقام قائمة الدخل لكل شهر",
+    "export": {
+      "statement": "قائمة الدخل",
+      "monthly": "التفصيل الشهري"
+    }
+  },
+  "customers": {
+    "title": "تقرير العملاء",
+    "summary": {
+      "active": "العملاء النشطون",
+      "activeHint": "عملاء الحسابات الذين اشتروا خلال الفترة",
+      "revenue": "مبيعات العملاء",
+      "revenueHint": "شاملة الضريبة",
+      "balance": "الأرصدة المستحقة",
+      "balanceHint": "غير المسدد من فواتير الفترة",
+      "walkInShare": "حصة العملاء النقديين",
+      "walkInHint": "من المبيعات للعملاء النقديين"
+    },
+    "topChart": "أفضل العملاء",
+    "topChartSubtitle": "أعلى 10 عملاء حسابات من حيث المبيعات",
+    "mix": "توزيع المبيعات",
+    "mixSubtitle": "عملاء الحسابات مقابل المبيعات النقدية",
+    "accountCustomers": "عملاء الحسابات",
+    "walkIn": "العملاء النقديون",
+    "walkInBadge": "نقدي",
+    "table": "ترتيب العملاء",
+    "tableSubtitle": "عدد العملاء: {{count}}",
+    "search": "ابحث عن عميل",
+    "invoices": "الفواتير",
+    "revenue": "المبيعات",
+    "lastInvoice": "آخر فاتورة",
+    "export": {
+      "customers": "ترتيب العملاء"
+    }
+  }
+}

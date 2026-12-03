@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#2549eb" />
+    <meta name="description" content="Tadbeer ERP - نظام تدبير لإدارة الشركات ونقاط البيع" />
+    <title>Tadbeer ERP | تدبير</title>
+    <script>
+      // Apply saved theme/language before React mounts to avoid a flash of the wrong layout.
+      (function () {
+        try {
+          var prefs = JSON.parse(localStorage.getItem('tadbeer.preferences') || '{}');
+          var lang = prefs.language || 'ar';
+          document.documentElement.lang = lang;
+          document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+          var theme = prefs.theme || 'light';
+          var dark = theme === 'dark' || (theme === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (dark) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

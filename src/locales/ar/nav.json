@@ -1,0 +1,58 @@
+{
+  "groups": {
+    "main": "الرئيسية",
+    "operations": "العمليات",
+    "finance": "المالية",
+    "management": "الإدارة"
+  },
+  "items": {
+    "dashboard": "لوحة التحكم",
+    "pos": "نقطة البيع",
+    "inventory": "المخزون",
+    "products": "المنتجات",
+    "categories": "التصنيفات",
+    "warehouses": "المخازن",
+    "stockMovements": "حركات المخزون",
+    "sales": "المبيعات",
+    "salesInvoices": "فواتير المبيعات",
+    "newSalesInvoice": "فاتورة جديدة",
+    "purchases": "المشتريات",
+    "purchaseOrders": "أوامر الشراء",
+    "partners": "العملاء والموردين",
+    "customers": "العملاء",
+    "suppliers": "الموردين",
+    "finance": "الفواتير والمدفوعات",
+    "invoices": "كل الفواتير",
+    "payments": "المدفوعات",
+    "hr": "الموظفين والصلاحيات",
+    "employees": "الموظفين",
+    "users": "المستخدمين",
+    "roles": "الأدوار والصلاحيات",
+    "reports": "التقارير",
+    "notifications": "الإشعارات",
+    "settings": "الإعدادات",
+    "profile": "الملف الشخصي"
+  },
+  "topbar": {
+    "search": "بحث سريع عن صفحة...",
+    "openPos": "فتح نقطة البيع",
+    "openMenu": "فتح القائمة",
+    "collapse": "طي القائمة",
+    "expand": "توسيع القائمة",
+    "quickCreate": "إنشاء سريع"
+  },
+  "userMenu": {
+    "profile": "ملفي الشخصي",
+    "settings": "الإعدادات",
+    "logout": "تسجيل الخروج",
+    "signedInAs": "مسجل الدخول باسم"
+  },
+  "quick": {
+    "salesInvoice": "فاتورة مبيعات",
+    "purchaseOrder": "أمر شراء",
+    "product": "منتج",
+    "customer": "عميل",
+    "supplier": "مورد",
+    "payment": "تسجيل دفعة"
+  }
+}

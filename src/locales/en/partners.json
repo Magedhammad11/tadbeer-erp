@@ -1,0 +1,189 @@
+{
+  "customers": {
+    "title": "Customers",
+    "subtitle": "Customer accounts, balances and account statements",
+    "add": "Add customer",
+    "newTitle": "New customer",
+    "newSubtitle": "Enter the customer's details to open an account",
+    "editTitle": "Edit customer",
+    "search": "Search by name, code, phone or email...",
+    "allTypes": "All types",
+    "withBalance": "With balance only",
+    "totalSales": "Total sales",
+    "invoicesCount": "Invoices",
+    "lastInvoice": "Last invoice",
+    "empty": "No customers yet",
+    "emptyHint": "Add your first customer to start issuing invoices and tracking balances",
+    "created": "Customer \"{{name}}\" added",
+    "updated": "Customer details saved",
+    "deleted": "Customer deleted",
+    "overLimit": "Balance exceeds the credit limit",
+    "walkInHint": "This is the default customer for cash sales at the point of sale. It cannot be deleted or deactivated.",
+    "stats": {
+      "total": "Total customers",
+      "activeCount": "{{n}} active",
+      "receivables": "Receivables",
+      "withBalance": "{{n}} customers with open balances",
+      "sales": "Total sales",
+      "salesHint": "All non-cancelled invoices",
+      "overLimit": "Over credit limit",
+      "overLimitHint": "Customers whose balance exceeds their limit"
+    },
+    "details": {
+      "balance": "Outstanding balance",
+      "balanceHint": "Amount due from the customer",
+      "settled": "Account fully settled",
+      "salesHint": "Excluding cancelled invoices",
+      "lastInvoiceHint": "Last invoice on {{date}}",
+      "noInvoicesYet": "No invoices yet",
+      "creditUsage": "Credit limit usage",
+      "noCreditLimit": "No credit limit set for this customer",
+      "ofLimit": "of",
+      "available": "Available credit:",
+      "exceededBy": "Limit exceeded by",
+      "unlimited": "Unlimited"
+    }
+  },
+  "suppliers": {
+    "title": "Suppliers",
+    "subtitle": "Supplier accounts, purchases and amounts payable",
+    "add": "Add supplier",
+    "newTitle": "New supplier",
+    "newSubtitle": "Enter the supplier's details and supply terms",
+    "editTitle": "Edit supplier",
+    "search": "Search by name, code, phone or contact person...",
+    "withBalance": "With balance only",
+    "categories": "Categories",
+    "totalPurchases": "Total purchases",
+    "ordersCount": "Orders",
+    "lastOrder": "Last order",
+    "termsDays": "{{n}} days",
+    "empty": "No suppliers yet",
+    "emptyHint": "Add your suppliers to create purchase orders and track what you owe",
+    "created": "Supplier \"{{name}}\" added",
+    "updated": "Supplier details saved",
+    "deleted": "Supplier deleted",
+    "stats": {
+      "total": "Total suppliers",
+      "activeCount": "{{n}} active",
+      "payables": "Payables",
+      "withBalance": "{{n}} suppliers awaiting payment",
+      "purchases": "Total purchases",
+      "purchasesHint": "Received purchase orders",
+      "avgTerms": "Average payment terms",
+      "avgTermsHint": "Across all suppliers"
+    },
+    "details": {
+      "balance": "Amount payable",
+      "balanceHint": "Amount we owe the supplier",
+      "settled": "Account fully settled",
+      "purchasesHint": "Received purchase orders only",
+      "lastOrderHint": "Last order on {{date}}",
+      "noOrdersYet": "No received orders yet",
+      "termsHint": "Bills are due {{n}} days after receipt",
+      "termsImmediate": "Payment due on receipt"
+    }
+  },
+  "statusFilter": {
+    "all": "All",
+    "active": "Active",
+    "inactive": "Inactive"
+  },
+  "filters": {
+    "allCities": "All cities"
+  },
+  "actions": {
+    "activate": "Activate",
+    "deactivate": "Deactivate",
+    "collect": "Collect",
+    "pay": "Pay"
+  },
+  "toast": {
+    "activated": "Account activated",
+    "deactivated": "Account deactivated"
+  },
+  "tabs": {
+    "statement": "Account statement",
+    "invoices": "Invoices",
+    "orders": "Purchase orders",
+    "payments": "Payments"
+  },
+  "details": {
+    "contact": "Contact information",
+    "memberSince": "Customer since {{date}}",
+    "supplierSince": "Supplier since {{date}}",
+    "noInvoices": "No invoices for this customer",
+    "noInvoicesHint": "Sales invoices issued to this customer will appear here",
+    "noOrders": "No purchase orders",
+    "noOrdersHint": "Purchase orders placed with this supplier will appear here",
+    "noPayments": "No payments recorded",
+    "noPaymentsHint": "Recorded payments will appear here with their vouchers",
+    "orderStatus": "Order status",
+    "paymentStatus": "Payment",
+    "dueOn": "Due {{date}}"
+  },
+  "form": {
+    "sections": {
+      "basic": "Basic information",
+      "contact": "Contact details",
+      "financial": "Financial & tax",
+      "supply": "Supply terms",
+      "other": "Notes & status"
+    },
+    "fields": {
+      "customerType": "Customer type",
+      "phoneHint": "Egyptian mobile number, e.g. 01012345678",
+      "addressPlaceholder": "Street, district...",
+      "creditLimit": "Credit limit",
+      "creditLimitHint": "Maximum allowed open balance (0 = no limit)",
+      "notesPlaceholder": "Internal notes about this account...",
+      "activeCustomer": "Active customer",
+      "activeCustomerHint": "Inactive customers don't appear when creating invoices or at the POS",
+      "walkInActive": "The walk-in customer must always stay active",
+      "contactPerson": "Contact person",
+      "contactPersonPlaceholder": "Name of the sales representative",
+      "paymentTerms": "Payment terms",
+      "paymentTermsHint": "Days allowed to pay a purchase bill after receipt",
+      "days": "days",
+      "categories": "Supplied categories",
+      "categoriesHint": "Product categories this supplier provides",
+      "activeSupplier": "Active supplier",
+      "activeSupplierHint": "Inactive suppliers don't appear when creating purchase orders"
+    }
+  },
+  "statement": {
+    "title": "Account statement",
+    "period": "Period",
+    "allTime": "All transactions",
+    "print": "Print statement",
+    "printedAt": "Printed on {{date}}",
+    "opening": "Opening balance",
+    "openingRow": "Balance brought forward",
+    "closing": "Closing balance",
+    "totals": "Period totals",
+    "document": "Document",
+    "details": "Details",
+    "balance": "Balance",
+    "forInvoice": "For",
+    "empty": "No transactions yet",
+    "emptyPeriod": "No transactions in this period",
+    "customer": {
+      "debit": "Invoices (debit)",
+      "credit": "Payments (credit)",
+      "totalDebit": "Total invoiced",
+      "totalCredit": "Total received",
+      "invoice": "Sales invoice",
+      "payment": "Receipt voucher",
+      "emptyHint": "The customer's invoices and payments will appear here once recorded"
+    },
+    "supplier": {
+      "debit": "Bills (credit)",
+      "credit": "Payments (debit)",
+      "totalDebit": "Total billed",
+      "totalCredit": "Total paid",
+      "invoice": "Purchase bill",
+      "payment": "Payment voucher",
+      "emptyHint": "Received purchase orders and payments will appear here"
+    }
+  }
+}

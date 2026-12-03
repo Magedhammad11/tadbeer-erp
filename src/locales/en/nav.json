@@ -1,0 +1,58 @@
+{
+  "groups": {
+    "main": "Main",
+    "operations": "Operations",
+    "finance": "Finance",
+    "management": "Management"
+  },
+  "items": {
+    "dashboard": "Dashboard",
+    "pos": "Point of Sale",
+    "inventory": "Inventory",
+    "products": "Products",
+    "categories": "Categories",
+    "warehouses": "Warehouses",
+    "stockMovements": "Stock movements",
+    "sales": "Sales",
+    "salesInvoices": "Sales invoices",
+    "newSalesInvoice": "New invoice",
+    "purchases": "Purchases",
+    "purchaseOrders": "Purchase orders",
+    "partners": "Customers & Suppliers",
+    "customers": "Customers",
+    "suppliers": "Suppliers",
+    "finance": "Invoices & Payments",
+    "invoices": "All invoices",
+    "payments": "Payments",
+    "hr": "Employees & Access",
+    "employees": "Employees",
+    "users": "Users",
+    "roles": "Roles & permissions",
+    "reports": "Reports",
+    "notifications": "Notifications",
+    "settings": "Settings",
+    "profile": "Profile"
+  },
+  "topbar": {
+    "search": "Jump to a page...",
+    "openPos": "Open POS",
+    "openMenu": "Open menu",
+    "collapse": "Collapse sidebar",
+    "expand": "Expand sidebar",
+    "quickCreate": "Quick create"
+  },
+  "userMenu": {
+    "profile": "My profile",
+    "settings": "Settings",
+    "logout": "Sign out",
+    "signedInAs": "Signed in as"
+  },
+  "quick": {
+    "salesInvoice": "Sales invoice",
+    "purchaseOrder": "Purchase order",
+    "product": "Product",
+    "customer": "Customer",
+    "supplier": "Supplier",
+    "payment": "Record payment"
+  }
+}

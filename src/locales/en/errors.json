@@ -1,0 +1,42 @@
+{
+  "codes": {
+    "INVALID_CREDENTIALS": "Incorrect email or password",
+    "ACCOUNT_DISABLED": "This account is disabled, contact your administrator",
+    "UNAUTHORIZED": "Your session expired, please sign in",
+    "FORBIDDEN": "You don't have permission to do this",
+    "NOT_FOUND": "The requested item was not found",
+    "VALIDATION_ERROR": "Please review the entered data",
+    "INSUFFICIENT_STOCK": "Requested quantity is not available in the warehouse",
+    "WALKIN_MUST_PAY_FULL": "Walk-in customers must pay the full amount",
+    "OVERPAYMENT": "Amount exceeds the total (change can only be given for cash)",
+    "INVOICE_HAS_PAYMENTS": "Invoices with payments cannot be cancelled",
+    "ALREADY_CANCELLED": "The invoice is already cancelled",
+    "ORDER_LOCKED": "This purchase order cannot be changed in its current status",
+    "ORDER_NOT_RECEIVED": "The purchase order has not been received yet",
+    "INVOICE_CANCELLED": "The invoice is cancelled",
+    "AMOUNT_EXCEEDS_BALANCE": "Amount exceeds the remaining balance",
+    "PRODUCT_IN_USE": "Product is used in invoices - deactivate it instead",
+    "CATEGORY_IN_USE": "Categories with products cannot be deleted",
+    "WAREHOUSE_NOT_EMPTY": "Warehouses with stock cannot be deleted",
+    "WAREHOUSE_IS_DEFAULT": "The default warehouse cannot be deleted",
+    "PARTNER_HAS_TRANSACTIONS": "Has recorded transactions - deactivate instead",
+    "WALKIN_PROTECTED": "The walk-in customer cannot be deleted",
+    "EMPLOYEE_HAS_USER": "Employee has a user account - delete it first",
+    "CANNOT_DELETE_SELF": "You cannot delete your own account",
+    "ROLE_IS_SYSTEM": "System roles cannot be modified or deleted",
+    "ROLE_IN_USE": "Role is assigned to users",
+    "NETWORK_ERROR": "Cannot reach the server, check your connection",
+    "SERVER_ERROR": "A server error occurred",
+    "unknown": "Something went wrong"
+  },
+  "pages": {
+    "forbiddenTitle": "Access denied",
+    "forbiddenText": "You don't have permission to open this page. Contact your administrator if you need it.",
+    "notFoundTitle": "Page not found",
+    "notFoundText": "The page may have moved or the link is incorrect.",
+    "crashTitle": "Something went wrong",
+    "crashText": "Sorry about that. Try reloading the page; if it keeps happening contact support.",
+    "goHome": "Back to home",
+    "loadFailed": "Could not load data"
+  }
+}
